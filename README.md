@@ -76,7 +76,7 @@ mindmap
 
 ---
 
-## � Komuta Merkezi (Command Terminal)
+## • Komuta Merkezi (Command Terminal)
 
 Uygulama genelinde `Ctrl + K` kombinasyonu ile aktifleşen taktiksel komut satırı üzerinden tüm modüllere hızlı erişim sağlanır. 
 
